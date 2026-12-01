@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: src/cli/go.mod
           cache-dependency-path: src/cli/go.sum
@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: src/cli/go.mod
           cache-dependency-path: src/cli/go.sum
@@ -54,7 +54,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # Same Go as the release build, so standard library findings match the shipped binaries.
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: src/cli/go.mod
           cache-dependency-path: src/cli/go.sum
