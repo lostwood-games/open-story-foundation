@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: src/cli/go.mod
           cache-dependency-path: src/cli/go.sum
@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: src/cli/go.mod
           cache-dependency-path: src/cli/go.sum
@@ -43,7 +43,7 @@ jobs:
         run: go vet ./...
       # staticcheck, errcheck, gosec and more; see src/cli/.golangci.yml.
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
           working-directory: src/cli
@@ -54,7 +54,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # Same Go as the release build, so standard library findings match the shipped binaries.
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: src/cli/go.mod
           cache-dependency-path: src/cli/go.sum
